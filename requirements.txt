@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+prefect==3.8.8
+requests
+python-dotenv

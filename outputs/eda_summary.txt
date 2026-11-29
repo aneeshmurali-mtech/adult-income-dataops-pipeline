@@ -1,0 +1,13 @@
+EXPLORATORY DATA ANALYSIS SUMMARY
+=================================
+Dataset shape: (48842, 16)
+Income categories: 2
+Numerical features: 6
+Categorical features: 8
+Encoded feature count: 102
+Feature importance sample size: 20000
+Correlation analysis: Completed
+Binning: Age groups
+Encoding: One-hot encoding
+Feature importance: Random Forest
+EDA status: Successful

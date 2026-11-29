@@ -1,0 +1,11 @@
+DATA PREPROCESSING SUMMARY
+==========================
+Original dataset shape: (48842, 15)
+Numerical columns: 6
+Categorical columns: 9
+Missing values before imputation: 6465
+Missing values after imputation: 0
+Numerical imputation: Median
+Categorical imputation: Mode
+Normalization: StandardScaler
+Preprocessing status: Successful
