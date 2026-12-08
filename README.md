@@ -4,6 +4,23 @@
 
 This project implements a cloud-based Data Science and ML application using the UCI Adult Census Income dataset.
 
+## Business Problem
+
+Identify the education and employment factors associated with income levels to help inform workforce training programs.
+
+## Group Details
+
+**Group ID:** To be added
+
+| Name | Email | Contribution |
+|---|---|---|
+| SHAKTHI GANESH R | 2025aa05472@wilp.bits-pilani.ac.in |
+| MOUNICA M | 2025aa05541@wilp.bits-pilani.ac.in |
+| VANMATHI M | 2025aa05692@wilp.bits-pilani.ac.in |
+| ANEESH MURALI | 2025aa05834@wilp.bits-pilani.ac.in |
+
+The analysis describes associations in this historical dataset, not causal relationships, and should not be used to make decisions about individuals.
+
 The project covers:
 - Data preprocessing and missing-value handling.
 - Exploratory Data Analysis (EDA).
@@ -15,7 +32,7 @@ The project covers:
 ## Project Structure
 
 ```text
-Assignment1/
+adult-income-dataops-pipeline/
 │
 ├── data/
 │   ├── adult.csv
@@ -28,12 +45,13 @@ Assignment1/
 │   └── Feature importance reports
 │
 ├── src/
+│   ├── download_data.py
+│   ├── inspect_data.py
 │   ├── preprocess.py
 │   ├── eda.py
 │   ├── pipeline.py
 │   └── api_client.py
 │
-├── logs/
 ├── reports/
 ├── requirements.txt
 ├── .env.example
@@ -51,7 +69,7 @@ Assignment1/
 
 ### 1. Clone or extract the project
 
-Open PowerShell in the project root directory (`Assignment1`).
+Open PowerShell in the project root directory.
 
 ### 2. Create a virtual environment
 
@@ -147,7 +165,7 @@ Note: The deployment uses Prefect's `.serve()` mechanism. The machine running th
 
 Configure the Prefect Cloud credentials before running the API client.
 
-Create a `.env` file in the project root using `.env.example` as a template.
+Copy `.env.example` to `.env` in the project root and replace the placeholder values with your Prefect Cloud credentials.
 
 ```env
 PREFECT_API_KEY=your_prefect_api_key
