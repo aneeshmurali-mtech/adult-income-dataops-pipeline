@@ -12,6 +12,8 @@ Identify the education and employment factors associated with income levels to h
 
 **Group ID:** To be added
 
+The following group members are contributors authorized to commit to the `main` branch:
+
 | Name | Email | Contribution |
 |---|---|---|
 | SHAKTHI GANESH R | 2025aa05472@wilp.bits-pilani.ac.in |
